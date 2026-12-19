@@ -137,14 +137,14 @@
           <article class="card">
             <figure>
               <img src="/assets/img/aspirante-coverage.jpg" width="800" height="500" loading="lazy" decoding="async"
-                   alt="RViz view of a simulated rectangular room where the robot's path, drawn in red, sweeps the free space in a zig-zag pattern.">
+                   alt="Top view of a simulated apartment with a corridor and four furnished rooms. The floor the robot has swept is shaded green and its last path is drawn in brown.">
             </figure>
             <div class="card-body">
-              <p class="meta">EL5206 course project · 2025</p>
+              <p class="meta">EL5206 course project · 2025, extended in 2026</p>
               <h3>El Aspirante: coverage path planning</h3>
-              <p>A simulated robot vacuum: a TurtleBot3 in Gazebo maps a room with GMapping, localizes with AMCL and navigates with <code>move_base</code>, while my own coverage planner generates waypoints to sweep all of its free space.</p>
+              <p>A simulated robot vacuum that cleans whole houses. My BFS coverage planner, ported to ROS 2 Jazzy, sends sweep lanes to Nav2 in five furnished Gazebo houses of increasing difficulty. A monitor measures the floor swept at the robot's true pose: 80–87% of the reachable floor, one run per house.</p>
               <ul class="tags" aria-label="Tools">
-                <li>ROS</li><li>Gazebo</li><li>GMapping</li><li>AMCL</li><li>Python</li>
+                <li>ROS 2</li><li>Nav2</li><li>Gazebo</li><li>AMCL</li><li>Python</li>
               </ul>
               <p class="card-links"><a href="https://github.com/eldiddy/aspirante">Repository <span aria-hidden="true">→</span></a></p>
             </div>

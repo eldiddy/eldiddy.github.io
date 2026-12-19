@@ -137,14 +137,14 @@
           <article class="card">
             <figure>
               <img src="/assets/img/aspirante-coverage.jpg" width="800" height="500" loading="lazy" decoding="async"
-                   alt="Vista de RViz de una sala rectangular simulada donde la trayectoria del robot, en rojo, barre el espacio libre en zigzag.">
+                   alt="Vista cenital de un departamento simulado con pasillo y cuatro piezas amobladas. El piso que el robot ya barrió aparece en verde y su último trayecto en café.">
             </figure>
             <div class="card-body">
-              <p class="meta">Proyecto del curso EL5206 · 2025</p>
+              <p class="meta">Proyecto del curso EL5206 · 2025, ampliado en 2026</p>
               <h3>El Aspirante: planificación de cobertura</h3>
-              <p>Una aspiradora robótica simulada: un TurtleBot3 en Gazebo mapea una sala con GMapping, se localiza con AMCL y navega con <code>move_base</code>, mientras mi propio planificador de cobertura genera waypoints para barrer todo su espacio libre.</p>
+              <p>Una aspiradora robótica simulada que limpia casas completas. Mi planificador de cobertura BFS, portado a ROS 2 Jazzy, envía carriles de barrido a Nav2 en cinco casas amobladas de Gazebo con dificultad creciente. Un monitor mide el piso barrido con la pose real del robot: 80–87 % del piso alcanzable, una corrida por casa.</p>
               <ul class="tags" aria-label="Herramientas">
-                <li>ROS</li><li>Gazebo</li><li>GMapping</li><li>AMCL</li><li>Python</li>
+                <li>ROS 2</li><li>Nav2</li><li>Gazebo</li><li>AMCL</li><li>Python</li>
               </ul>
               <p class="card-links"><a href="https://github.com/eldiddy/aspirante">Repositorio <span aria-hidden="true">→</span></a></p>
             </div>
