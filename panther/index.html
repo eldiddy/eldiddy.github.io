@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Visor de recorridos</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b1013'/%3E%3Cg fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M5 22a11 11 0 0 1 22 0M10 22a6 6 0 0 1 12 0'/%3E%3C/g%3E%3Ccircle cx='16' cy='22' r='2.5' fill='%23f1c63a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div id="videos"></div>
+<canvas id="lienzo"></canvas>
+<main id="app">
+  <section id="vista" aria-label="Vista 3D del recorrido"></section>
+  <div id="paneles"></div>
+  <footer id="barra">
+    <div id="pista" role="slider" tabindex="0" aria-label="Tiempo de la grabación" aria-valuemin="0"><i id="hecho"></i><b id="perilla"></b><div id="marcas"></div><output id="globo"></output></div>
+    <div id="graficos"></div>
+    <div id="mandos">
+      <button id="play" aria-label="Reproducir"></button>
+      <span id="hora"><strong>00:00</strong> / 00:00</span>
+      <label class="sel">Velocidad <select id="vel"><option value="0.5">0,5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="5">5×</option><option value="10">10×</option></select></label>
+      <div class="seg" id="modos" role="group" aria-label="Vista"><button data-v="seguir">Seguir</button><button data-v="cenital">Cenital</button><button data-v="bordo">A bordo</button><button data-v="libre">Libre</button></div>
+      <div class="seg" id="mapas" role="group" aria-label="Mapa"></div>
+      <div class="seg" id="colores" role="group" aria-label="Color de la nube"><button data-c="0">Altura</button><button data-c="1">Color de cámaras</button></div>
+      <label class="chk" id="c-todo"><input type="checkbox" id="todo"> Mapa completo</label>
+      <label class="chk" id="c-lidar"><input type="checkbox" id="lidar"> LiDAR sobre las cámaras</label>
+      <button id="b-sensores" aria-expanded="false" aria-controls="menu">Sensores</button>
+    </div>
+  </footer>
+  <div id="menu" hidden></div>
+</main>
+<p id="carga">Cargando <span>0</span> %</p>
+<script src="three.min.js"></script>
+<script src="base.js"></script>
+<script src="datos/recorrido.js"></script>
+<script src="direccion.js"></script>
+<script src="web.js"></script>
+<script src="robot.js"></script>
+<script src="escena.js"></script>
+<script src="paneles.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
